@@ -31,5 +31,5 @@ Projekat obuhvata temu bloga, logikom i slučajevima korišćenja raspolažu reg
 U okviru ConsoleUseCaseLogger-a, u trenutku kada se zabeleži use case u konzoli, nakon toga sledi kod koji svaki taj zabeleženi use case dodaje u bazu podataka (UseCaseLogs).
 
 ## Dizajn baze podataka
-
+Nakon pokretanja migracija, potrebno je importovati sql skriptu.
 ![blog_database_diagram](https://github.com/joyyana/Blog_API/assets/93037003/fea3ade8-7904-452c-8c81-04b5fd95a280)
