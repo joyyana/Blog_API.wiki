@@ -32,4 +32,5 @@ U okviru ConsoleUseCaseLogger-a, u trenutku kada se zabeleži use case u konzoli
 
 ## Dizajn baze podataka
 Nakon pokretanja migracija, potrebno je importovati sql skriptu.
+
 ![blog_database_diagram](https://github.com/joyyana/Blog_API/assets/93037003/fea3ade8-7904-452c-8c81-04b5fd95a280)
