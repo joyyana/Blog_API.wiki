@@ -5,6 +5,7 @@ Projekat obuhvata temu bloga, logikom i slučajevima korišćenja raspolažu reg
 1. Registracija (u trenutku registrovanja običan korisnik dobija default slučajeve korišćenja)
 2. Prijava JWT tokenom
 3. Pretraživanje blog post-ova, tagova, kategorija, komentara (preko query string-a, obavezno se prosleđuje blogPostId jer od blog post-a zavisi prikaz hijerarhije komentara), korisnika (u pitanju je jedan query i u okviru njega se ispituje i vrši prikaz i za admina i za obične korisnike, logika ide u smeru da obični korisnici pretražuju druge profile i prikazuje im se kolekcija blog post id-eva pretraženog korisnika, a admin pored toga, još može da vidi kriptovanu lozinku i kolekciju slučajeva korišćenja dozvoljenih za tog korisnika dok su ova svojstva pri konačnom prikazu običnom korisniku vrednosti null)
+Pretraga komentara: 
 
 ![1](https://github.com/joyyana/Blog_API/assets/93037003/5b6306f7-13cf-4ee3-867b-071bbfa4dab5)
 
