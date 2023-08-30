@@ -5,8 +5,11 @@ Projekat obuhvata temu bloga, logikom i slučajevima korišćenja raspolažu reg
 1. Registracija (u trenutku registrovanja običan korisnik dobija default slučajeve korišćenja)
 2. Prijava JWT tokenom
 3. Pretraživanje blog post-ova, tagova, kategorija, komentara (preko query string-a, obavezno se prosleđuje blogPostId jer od blog post-a zavisi prikaz hijerarhije komentara), korisnika (u pitanju je jedan query i u okviru njega se ispituje i vrši prikaz i za admina i za obične korisnike, logika ide u smeru da obični korisnici pretražuju druge profile i prikazuje im se kolekcija blog post id-eva pretraženog korisnika, a admin pored toga, još može da vidi kriptovanu lozinku i kolekciju slučajeva korišćenja dozvoljenih za tog korisnika dok su ova svojstva pri konačnom prikazu običnom korisniku vrednosti null)
+
 ![1](https://github.com/joyyana/Blog_API/assets/93037003/5b6306f7-13cf-4ee3-867b-071bbfa4dab5)
+
 4. Kreiranje, modifikovanje i brisanje blog post-ova. Prilikom kreiranja blog post-a "Tags" i "Categories" su kolekcije integer-a, a prilikom update-a kolekcija objekata sa svojstvima "NewTagIdsToAdd" i "NewCategoryIdsToAdd"
+
 ![2](https://github.com/joyyana/Blog_API/assets/93037003/29154e59-6864-423b-b7f5-6843d1a41786)
 
 5. Pojedinačno kreiranje taga ili u trenutku update-a blog post-a (mogu se poslati obe vrednosti ili samo jedna: "TagName" odnosi se na novi tag koji korisnik želi da doda i "NewTagIdsToAdd" se odnosi na kolekciju postojećih tagova koje može da dodeli blog post-u)
