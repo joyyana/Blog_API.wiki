@@ -9,7 +9,7 @@ Pretraga komentara:
 
 ![1](https://github.com/joyyana/Blog_API/assets/93037003/5b6306f7-13cf-4ee3-867b-071bbfa4dab5)
 
-4. Kreiranje, modifikovanje i brisanje blog post-ova. Prilikom kreiranja blog post-a "Tags" i "Categories" su kolekcije integer-a, a prilikom update-a kolekcija objekata sa svojstvima "NewTagIdsToAdd" i "NewCategoryIdsToAdd". 
+4. Kreiranje, modifikovanje i brisanje blog post-ova. Prilikom kreiranja blog post-a "Tags" i "Categories" su kolekcije integer-a, a prilikom update-a  objekti sa svojstvima "NewTagIdsToAdd" i "NewCategoryIdsToAdd". 
 
 ![2](https://github.com/joyyana/Blog_API/assets/93037003/29154e59-6864-423b-b7f5-6843d1a41786)
 
